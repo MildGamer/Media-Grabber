@@ -11,3 +11,4 @@ obj/
 *.keystore
 .DS_Store
 local.properties
+build/
