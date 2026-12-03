@@ -1,0 +1,13 @@
+build/
+gen/
+bin/
+obj/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jks
+*.keystore
+.DS_Store
+local.properties
